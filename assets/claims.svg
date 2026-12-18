@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="226" height="148" viewBox="0 0 226 148" role="img" aria-labelledby="title">
+<title id="title">Image evidence and document retrieval</title>
+<defs><pattern id="grid" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="1" fill="#ffb761" opacity=".21"/></pattern></defs>
+<rect width="226" height="148" rx="14" fill="#091b2b"/>
+<rect width="226" height="148" rx="14" fill="url(#grid)"/>
+<g stroke="#ffb761" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<rect x="70" y="24" width="88" height="92" rx="6" transform="rotate(-12 114 70)" fill="#1e3a4b" opacity=".55"/>
+<rect x="82" y="34" width="84" height="91" rx="6" transform="rotate(8 124 79)" fill="#123346"/>
+<rect x="72" y="29" width="84" height="92" rx="5" fill="#091b2b" stroke="#ffca81"/>
+<path d="M83 96h60m-60 11h34M82 82l15-18 10 6 14-18 24 30z"/>
+<circle cx="95" cy="50" r="5" fill="#ffca81" stroke="#ffca81"/>
+<path d="M52 56V37h11m103 0h12v19M52 90v19h11m103 0h12V90" stroke="#e6fafc"/>
+<path d="M37 75h154" stroke-width="9" opacity=".12"/><path d="M37 75h154"/>
+</g>
+</svg>
