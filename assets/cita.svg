@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="216" viewBox="0 0 360 216" role="img" aria-labelledby="title">
+<title id="title">Cita RAG · 0.654 SciFact titles · Recall@10</title>
+<defs><pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="9" cy="9" r="1" fill="#ff9d62" opacity=".28"/></pattern></defs>
+<rect width="360" height="216" rx="14" fill="#0b1627"/>
+<rect width="360" height="216" rx="14" fill="url(#grid)"/>
+<path d="M25 69H335" stroke="#374559"/>
+<g fill="#ff9d62" font-family="Consolas,monospace" font-size="18"><text x="24" y="46">01 /</text></g>
+<g font-family="Arial, Helvetica,sans-serif"><text x="82" y="47" fill="#f3f8fa" font-size="27" font-weight="700">Cita RAG</text>
+<text x="22" y="144" fill="#ff9d62" font-weight="700" font-size="55" letter-spacing="-2">0.654</text>
+<text x="25" y="185" fill="#c6d9e8" font-size="20">SciFact titles · Recall@10</text></g>
+<g stroke="#ff9d62" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"><circle cx="286" cy="112" r="26"/><circle cx="286" cy="112" r="14" opacity=".5"/><path d="M304 131l20 19M279 112h14m-7-7v14"/></g>
+</svg>
